@@ -1,0 +1,38 @@
+# Render one cinematic long-form (render_cine.py: FLUX images + depth parallax + per-scene voice -> 16:9 mp4) pushed on a cine/* branch.
+# jobs/<id>/ = script.json, img_NN.jpg, vo/lNNN.wav (+ any cached depth_NN.png); pipeline/ = render_cine.py, music.py, fonts.
+# Artifact <id> (7 days) = <id>.mp4, <id>.meta.json, <id>.grid.jpg.
+name: cine
+on:
+  push:
+    branches: ['cine/**']
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pillow numpy opencv-python-headless onnxruntime
+      - uses: actions/cache@v4
+        with:
+          path: depth.onnx
+          key: depth-anything-v2-small
+      - run: |
+          id=$(ls jobs | head -1)
+          echo "ID=$id" >> "$GITHUB_ENV"
+          export DEPTH_ONNX="$GITHUB_WORKSPACE/depth.onnx"
+          cd pipeline && python render_cine.py "../jobs/$id/script.json" "../jobs/$id" "$GITHUB_WORKSPACE/$id.mp4"
+      - run: |
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$ID.mp4")
+          ffmpeg -v error -y -i "$ID.mp4" -vf "fps=12/$d,scale=480:-2,tile=4x3" -frames:v 1 "$ID.grid.jpg"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.ID }}
+          path: |
+            ${{ env.ID }}.mp4
+            ${{ env.ID }}.meta.json
+            ${{ env.ID }}.grid.jpg
+          retention-days: 7
