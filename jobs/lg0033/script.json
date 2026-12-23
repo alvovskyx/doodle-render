@@ -1,0 +1,658 @@
+{
+ "title": "The Physics Tricks That Lie To Your Senses",
+ "lang": "en",
+ "niche": "science",
+ "format": "doodle 16:9 long",
+ "checked": "https://blog.chitti.app/mirror-reflection-explained-a-fun-science-guide; https://discovery.ucl.ac.uk/id/eprint/4143/1/4143.pdf; https://note.com/lyco_pene/n/n457af32c14b2?hl=en; https://note.com/tetsugaku_ch/n/n0b7e17a95af0?hl=en; https://www.sankomenen.com/en/left-right-reversal-side-profile-mirror; https://en.wikipedia.org/wiki/Holography; https://pmc.ncbi.nlm.nih.gov/articles/PMC9576282/; https://www.laserfocusworld.com/optics/article/16547644/holographic-interferometers-test-structures-and-composites; https://www.nature.com/articles/s41377-024-01453-x; https://www.rp-photonics.com/holography.html; http://hyperphysics.phy-astr.gsu.edu/hbase/Tables/rstiv.html; https://en.wikipedia.org/wiki/Tungsten; https://hypertextbook.com/facts/2004/DeannaStewart.shtml; https://www.engineeringtoolbox.com/resistivity-conductivity-d_418.html; https://www.vedantu.com/jee-main/the-temperature-coefficient-of-resistance-of-physics-question-answer; https://densitycalculator.net/; https://turn2engineering.com/calculators/density-calculator; https://www.calculatorsoup.com/calculators/physics/density.php; https://www.giss.nasa.gov/edu/nycri/units/pmarchase/2a-density.pdf; https://www.omnicalculator.com/physics/density-mass-volume; https://en.wikipedia.org/wiki/Christiaan_Huygens; https://en.wikipedia.org/wiki/Equation_of_time; https://en.wikipedia.org/wiki/Pendulum; https://www.aps.org/archives/publications/apsnews/201706/history.cfm; https://www.nature.com/articles/srep23580; https://courses.lumenlearning.com/suny-physics/chapter/8-1-linear-momentum-and-force/; https://en.wikipedia.org/wiki/Momentum; https://phys.libretexts.org/Courses/Merrimack_College/Conservation_Laws_Newton's_Laws_and_Kinematics_version_2.0/02%3A_C2)_Particles_and_Interactions/2.02%3A_Momentum; https://www.bbc.co.uk/bitesize/guides/zytb8mn/revision/1; https://www.hec.usace.army.mil/confluence/rasdocs/ras1dtechref/6.4/theoretical-basis-for-one-dimensional-and-two-dimensional-hydrodynamic-calculations/1d-unsteady-flow-hydrodynamics/momentum-equation",
+ "voice": {
+  "engine": "gemini",
+  "gvoice": "Charon",
+  "tempo": 1.0
+ },
+ "style": "simple black and white pencil sketch on white paper, whiteboard doodle illustration, clean thin black line art, lots of white space, no shading, no color, no text, no letters, absolutely no words or writing anywhere, everything hand-drawn",
+ "hero": "a simple human doodle character with spiky hair, wearing a round science goggle on his forehead and holding a small wooden pointer",
+ "chapters": [
+  {
+   "name": "The Mirror Swap",
+   "scene": 4
+  },
+  {
+   "name": "The Frozen Light",
+   "scene": 24
+  },
+  {
+   "name": "The Cold Glow",
+   "scene": 43
+  },
+  {
+   "name": "The Impossible Cube",
+   "scene": 62
+  },
+  {
+   "name": "The Secret Sync",
+   "scene": 81
+  },
+  {
+   "name": "The Stopping Force",
+   "scene": 100
+  }
+ ],
+ "scenes": [
+  {
+   "line": "Our eyes and hands constantly lie to us about the physical world.",
+   "img": "the hero looking confused at a floating apple",
+   "cap": "eyes lie"
+  },
+  {
+   "line": "A flat mirror does something completely different from what you think.",
+   "img": "a hand touching a flat mirror showing a backward arrow",
+   "cap": "mirror trick"
+  },
+  {
+   "line": "A tiny metal cube weighs as much as a dog.",
+   "img": "a tiny cube on a giant scale tipping it down",
+   "cap": "heavy cube"
+  },
+  {
+   "line": "By the end of this video, you will see the hidden forces behind these everyday illusions.",
+   "img": "the hero pointing at a glowing question mark",
+   "cap": "hidden forces"
+  },
+  {
+   "line": "Why does a flat mirror reverse your depth instead of your left and right sides?",
+   "img": "the hero looking confused in front of a flat wall mirror",
+   "cap": "mirror swap"
+  },
+  {
+   "line": "You probably assume your reflection is a twin standing face to face with you.",
+   "img": "the hero pointing at his own glowing reflection in the glass",
+   "cap": "twin myth"
+  },
+  {
+   "line": "Stand in front of the glass and raise your right hand right now.",
+   "img": "the hero raising his right hand while the reflection raises its hand",
+   "cap": "raise hand"
+  },
+  {
+   "line": "Notice that your mirrored hand stays faithfully on the exact same side.",
+   "img": "close up of two hands touching the glass surface from opposite sides",
+   "cap": "stays right"
+  },
+  {
+   "line": "The reflection never actually crosses the invisible boundary to the other edge.",
+   "img": "a vertical dividing line running straight down the middle of a mirror",
+   "cap": "no side swap"
+  },
+  {
+   "line": "Your left ear remains on the left and your right ear stays right.",
+   "img": "the hero touching both of his ears while looking at the glass",
+   "cap": "ears match"
+  },
+  {
+   "line": "A mirror reflects incoming light along the axis perpendicular to its smooth surface.",
+   "img": "straight arrows bouncing directly off a flat glass plane at right angles",
+   "cap": "perpendicular"
+  },
+  {
+   "line": "This means the incoming photons bounce straight back toward your watching eyes.",
+   "img": "light rays traveling from the hero to the glass and returning",
+   "cap": "bounce back"
+  },
+  {
+   "line": "What actually reverses in this setup is your deep front and back axis.",
+   "img": "a three dimensional arrow pointing through the hero toward the glass",
+   "cap": "depth axis"
+  },
+  {
+   "line": "Your nose points toward the glass while your reflection points away from it.",
+   "img": "the hero facing a mirror with noses pointing in opposite directions",
+   "cap": "noses opposite"
+  },
+  {
+   "line": "The entire image exists virtually behind the glass at an equal distance away.",
+   "img": "dotted lines showing a ghostly version of the hero behind the wall",
+   "cap": "virtual space"
+  },
+  {
+   "line": "Zero left and right pixels are actually swapped by the glass during reflection.",
+   "img": "a digital grid showing zero changes across the horizontal axis",
+   "cap": "zero pixel swap"
+  },
+  {
+   "line": "So why does written text look completely flipped when you hold it up?",
+   "img": "the hero holding a piece of paper with scrambled lines against glass",
+   "cap": "flipped text"
+  },
+  {
+   "line": "You committed a secret physical rotation before showing the paper to the glass.",
+   "img": "a curved rotation arrow spinning a paper around in mid air",
+   "cap": "you rotated it"
+  },
+  {
+   "line": "You picked up the object and spun it one hundred eighty degrees around.",
+   "img": "the hero twisting a page to face the reflective surface",
+   "cap": "one hundred eighty"
+  },
+  {
+   "line": "You forced the front face to point backward into the silvered room.",
+   "img": "a hand pushing a transparent sheet through a solid wall",
+   "cap": "pushed through"
+  },
+  {
+   "line": "Your reflection is not a separate twin living inside some strange alternate universe.",
+   "img": "the hero high fiving his own glowing hand through a glass pane",
+   "cap": "not a twin"
+  },
+  {
+   "line": "It is simply you pushed entirely through the flat plane of the glass.",
+   "img": "the hero merging into a bright silhouette inside the mirror",
+   "cap": "pushed through glass"
+  },
+  {
+   "line": "Your geometry obeys strict optical laws that completely defy your everyday human intuition.",
+   "img": "the hero scratching his spiky hair with confused swirling question marks",
+   "cap": "optical laws"
+  },
+  {
+   "line": "If a simple glass surface can trick your geometry, what happens when you freeze an entire three dimensional light field on flat film?",
+   "img": "a camera lens capturing a complex web of glowing light rays in space",
+   "cap": "light field"
+  },
+  {
+   "line": "How does a completely flat piece of film store and rebuild a three dimensional light field?",
+   "img": "the hero staring at a very flat photographic film glowing slightly",
+   "cap": "3d film"
+  },
+  {
+   "line": "You begin by taking one pure laser beam and splitting it into two separate paths.",
+   "img": "a single ray of light hitting a slanted glass plate and dividing",
+   "cap": "laser split"
+  },
+  {
+   "line": "The first path bounces off your target object and carries all its complex surface details.",
+   "img": "light bouncing off a tiny spinning cube toward a blank sheet",
+   "cap": "object beam"
+  },
+  {
+   "line": "The second path travels directly toward the recording surface without ever touching the subject.",
+   "img": "a straight beam of light moving across the page unimpeded",
+   "cap": "reference beam"
+  },
+  {
+   "line": "These two distinct light waves finally crash into each other right on the emulsion layer.",
+   "img": "two wavy lines overlapping and crossing each other on a dark block",
+   "cap": "beams crash"
+  },
+  {
+   "line": "They create a chaotic storm of overlapping peaks and valleys known as interference.",
+   "img": "water ripples overlapping inside a shallow circular dish",
+   "cap": "interference"
+  },
+  {
+   "line": "The photographic film captures this messy invisible interaction instead of a normal camera picture.",
+   "img": "the hero holding up a completely dark and grey transparent sheet",
+   "cap": "captured mess"
+  },
+  {
+   "line": "Developing this exposed plate reveals nothing recognizable to your naked eyes.",
+   "img": "the hero looking confused at a swirling pattern of grey smudges",
+   "cap": "no picture"
+  },
+  {
+   "line": "Instead the surface is covered in millions of microscopic lines etched into the chemical grains.",
+   "img": "zoomed in view of wavy parallel lines inside a small circle",
+   "cap": "micro lines"
+  },
+  {
+   "line": "This intricate physical texture acts as a complex diffraction grating for incoming photons.",
+   "img": "light rays bending sharply as they pass through narrow physical gaps",
+   "cap": "grating"
+  },
+  {
+   "line": "Your microscopic fringe spacing matches the exact wavelength of light perfectly.",
+   "img": "a tiny ruler measuring the incredibly small gap between two waves",
+   "cap": "exact wavelength"
+  },
+  {
+   "line": "You break off a small corner of this developed plate and shine a laser through it.",
+   "img": "the hero snipping a corner of the film with a tiny pair of scissors",
+   "cap": "cut corner"
+  },
+  {
+   "line": "Every single fragment still contains the information needed to rebuild the whole scene.",
+   "img": "a tiny piece of film projecting a small complete image outward",
+   "cap": "whole image"
+  },
+  {
+   "line": "The image appears floating in empty space behind the glass with full depth.",
+   "img": "a ghost cube floating in the air above the hero finger",
+   "cap": "floating depth"
+  },
+  {
+   "line": "Moving your head around lets you look behind foreground objects just like reality.",
+   "img": "the hero peeking sideways around a floating glowing square",
+   "cap": "parallax"
+  },
+  {
+   "line": "Your eyes focus at different distances because the light wavefronts are truly reconstructed.",
+   "img": "multiple focus rings hovering near the eye of the hero",
+   "cap": "true wavefront"
+  },
+  {
+   "line": "Nothing is stored as pixels or ink dots on this transparent medium.",
+   "img": "a magnifying glass showing a completely smooth surface with no grid",
+   "cap": "no pixels"
+  },
+  {
+   "line": "You are simply trapping wave interference inside a solid physical matrix.",
+   "img": "waves trapped inside a glass box like glowing fish",
+   "cap": "trapped waves"
+  },
+  {
+   "line": "That frozen pattern holds light in place, but what happens when you dunk a glowing light bulb into liquid nitrogen?",
+   "img": "a light bulb hissing and smoking as it enters a boiling frosty beaker",
+   "cap": "liquid nitrogen"
+  },
+  {
+   "line": "Why does an incandescent light bulb glow significantly brighter when you dunk it in liquid nitrogen?",
+   "img": "the hero holding a glowing light bulb above a bubbling container",
+   "cap": "brighter bulb"
+  },
+  {
+   "line": "Your everyday household bulb relies on a tiny coiled wire called a tungsten filament.",
+   "img": "a close up of a coiled wire inside a glass bulb",
+   "cap": "tungsten coil"
+  },
+  {
+   "line": "Electricity pushes through this thin metal to create both intense heat and visible light.",
+   "img": "lightning bolts hitting the wire and making it glow orange",
+   "cap": "intense heat"
+  },
+  {
+   "line": "Normally that glowing wire stabilizes at roughly two thousand five hundred degrees Celsius.",
+   "img": "a thermometer showing a very high temperature level",
+   "cap": "twenty five hundred"
+  },
+  {
+   "line": "Now you take that glowing bulb and submerge the glass entirely into liquid nitrogen.",
+   "img": "the hero dropping the bulb into a smoking flask of fluid",
+   "cap": "liquid nitrogen"
+  },
+  {
+   "line": "The freezing fluid instantly drops the temperature of the outer glass and inner wire.",
+   "img": "frost crystals spreading rapidly across the surface of the glass",
+   "cap": "freezing fluid"
+  },
+  {
+   "line": "Metals behave strangely when you strip away their thermal energy and cool them down.",
+   "img": "the hero shivering while looking at a shrinking metal bar",
+   "cap": "strange metal"
+  },
+  {
+   "line": "Tungsten is a conductor whose electrical resistance decreases as it gets colder.",
+   "img": "a downward sloping arrow next to a metal wire",
+   "cap": "resistance drops"
+  },
+  {
+   "line": "You plug the freezing bulb back into a standard wall outlet providing constant voltage.",
+   "img": "a plug connecting into a wall socket with sparks",
+   "cap": "wall outlet"
+  },
+  {
+   "line": "Lower tungsten resistance allows more current to flow at the exact same voltage.",
+   "img": "a flood of arrows rushing through a wide open pipe",
+   "cap": "more current"
+  },
+  {
+   "line": "Ohm law dictates that less opposition in the path lets electrical charges surge faster.",
+   "img": "a cute battery pushing electrons through a short wire",
+   "cap": "ohm law"
+  },
+  {
+   "line": "More electrical current rushing through the wire creates a massive surge in total power.",
+   "img": "the hero wearing sunglasses as the light beam blinds him",
+   "cap": "power surge"
+  },
+  {
+   "line": "That sudden power boost forces the filament to emit a blindingly fierce white glow.",
+   "img": "sun rays bursting out from a tiny round glass orb",
+   "cap": "fierce glow"
+  },
+  {
+   "line": "Physics tricks your expectations by making extreme cold create extreme brightness instead of darkness.",
+   "img": "the hero scratching his head with a question mark floating above",
+   "cap": "cold brightness"
+  },
+  {
+   "line": "However you are pushing the fragile materials of the bulb past their absolute limits.",
+   "img": "tiny stress cracks spider webbing across the cold glass",
+   "cap": "fragile limits"
+  },
+  {
+   "line": "Uneven cooling across the thick glass surface creates a severe internal thermal shock.",
+   "img": "a glass sphere splitting cleanly in half with a loud crack",
+   "cap": "thermal shock"
+  },
+  {
+   "line": "The outer shell expands or contracts at a completely different rate than the base.",
+   "img": "two puzzle pieces failing to fit together properly",
+   "cap": "different rates"
+  },
+  {
+   "line": "Soon the pressure becomes too great and the glass container shatters into tiny pieces.",
+   "img": "shards of glass flying through the air around the surprised hero",
+   "cap": "glass shatters"
+  },
+  {
+   "line": "Temperature can force metal to change its behavior, but mass can play an even bigger trick on your muscles.",
+   "img": "the hero lifting a heavy anvil while struggling with his arms",
+   "cap": "muscle trick"
+  },
+  {
+   "line": "Why does a small tungsten cube feel so absurdly heavy when you lift it?",
+   "img": "the hero struggles to lift a tiny metal block",
+   "cap": "tungsten cube"
+  },
+  {
+   "line": "Your brain expects a small object to require very little muscle force.",
+   "img": "brain icon glowing next to a small box",
+   "cap": "brain expectation"
+  },
+  {
+   "line": "Tungsten is a very dense metal compared to water in its standard solid form.",
+   "img": "scale comparing water jug to heavy metal block",
+   "cap": "19x water"
+  },
+  {
+   "line": "A cube of this metal can have a high mass depending on its exact dimensions.",
+   "img": "the hero next to a heavy block and a digital scale",
+   "cap": "19 kilograms"
+  },
+  {
+   "line": "That mass equals the weight of a large dog packed into your palm.",
+   "img": "a happy dog sitting next to a tiny metal cube",
+   "cap": "dog weight"
+  },
+  {
+   "line": "Your hand uses past experience with wood and plastic to guess weight.",
+   "img": "hand weighing a piece of wood and plastic",
+   "cap": "past experience"
+  },
+  {
+   "line": "Vision tells your nervous system that the object is quite small.",
+   "img": "giant eyeball looking down at a tiny cube",
+   "cap": "vision tricks"
+  },
+  {
+   "line": "Muscle memory prepares to exert a gentle and controlled upward force.",
+   "img": "arm muscles flexing with a gentle glow",
+   "cap": "gentle force"
+  },
+  {
+   "line": "Then reality hits your fingertips and completely shatters that quick mental prediction.",
+   "img": "the hero looking surprised as his hand drops",
+   "cap": "reality hits"
+  },
+  {
+   "line": "Gold shares almost the exact same extreme density as this stubborn metal.",
+   "img": "shiny gold bar next to the tungsten cube",
+   "cap": "gold density"
+  },
+  {
+   "line": "Size completely lies to your hand because volume does not equal mass.",
+   "img": "big foam block floating away from a tiny heavy block",
+   "cap": "size lies"
+  },
+  {
+   "line": "Osmium is denser still, reaching about twenty two point six grams per cubic centimeter.",
+   "img": "the hero measuring a hyper dense block with a ruler",
+   "cap": "22.6 g/cm3"
+  },
+  {
+   "line": "Nineteen point three grams per cubic centimeter of density packs into a tiny space.",
+   "img": "magnifying glass zooming into dense atomic grid",
+   "cap": "19.3 grams"
+  },
+  {
+   "line": "Atoms pack tightly together inside the crystal lattice without leaving much empty room.",
+   "img": "tightly packed spheres shaking hands in a grid",
+   "cap": "tight atoms"
+  },
+  {
+   "line": "Heavier atomic nuclei pull stronger on gravity while taking up very little volume.",
+   "img": "heavy nucleus pulling down a small grid with arrows",
+   "cap": "strong pull"
+  },
+  {
+   "line": "Your sensory cortex scrambles to adjust the muscle tension within milliseconds.",
+   "img": "nervous system firing electrical signals up the arm",
+   "cap": "rapid adjustment"
+  },
+  {
+   "line": "This surprise proves how much you rely on visual cues for physical tasks.",
+   "img": "the hero scratching his head in front of a giant question mark",
+   "cap": "visual reliance"
+  },
+  {
+   "line": "Physics exploits the shortcuts that your brain takes every single second.",
+   "img": "shortcut road sign bending around a heavy cube",
+   "cap": "brain shortcut"
+  },
+  {
+   "line": "Dense objects surprise your hands, but separate objects can coordinate without touching at all.",
+   "img": "two separate magnets floating and spinning in mid air",
+   "cap": "no touching"
+  },
+  {
+   "line": "How do completely separate metronomes on a shared board manage to sync up their swinging?",
+   "img": "the hero pointing at multiple ticking metronomes on a wooden board",
+   "cap": "sync up"
+  },
+  {
+   "line": "Each metronome starts out swinging at nearly the same frequency as the others.",
+   "img": "three metronomes swinging out of time with each other",
+   "cap": "different times"
+  },
+  {
+   "line": "You place them all together on a wooden structure.",
+   "img": "a wooden board balancing across two empty rolling soda cans",
+   "cap": "loose board"
+  },
+  {
+   "line": "As they swing back and forth, they exert tiny mechanical pushes through the board.",
+   "img": "tiny arrow forces pushing sideways against the wooden base platform",
+   "cap": "tiny pushes"
+  },
+  {
+   "line": "These subtle vibrations act as a hidden bridge of communication between the machines.",
+   "img": "wavy lines traveling through the wood connecting two swinging devices",
+   "cap": "hidden bridge"
+  },
+  {
+   "line": "Energy shifts constantly back and forth through this platform with every single tick.",
+   "img": "glowing energy sparks moving horizontally across the wooden plank surface",
+   "cap": "energy shifts"
+  },
+  {
+   "line": "The whole system hates wasted motion and seeks the path of least resistance.",
+   "img": "the hero scratching his head next to a swirling energy vortex",
+   "cap": "least resistance"
+  },
+  {
+   "line": "One pendulum naturally nudges the board slightly faster than the others do.",
+   "img": "one fast pendulum pushing harder on the base support structure",
+   "cap": "faster nudge"
+  },
+  {
+   "line": "The moving board reacts by pushing back against the slower swinging pendulums.",
+   "img": "arrows showing the board pushing back against a lagging clock",
+   "cap": "pushing back"
+  },
+  {
+   "line": "This constant feedback loop forces every single gear to adjust its timing slightly.",
+   "img": "spinning gear wheels interlocking tightly together inside a clock body",
+   "cap": "feedback loop"
+  },
+  {
+   "line": "Eventually all the chaotic ticking matches into one single unified rhythm.",
+   "img": "all metronomes swinging together in perfect unison on the shared board",
+   "cap": "unified rhythm"
+  },
+  {
+   "line": "Christiaan Huygens first watched two pendulum clocks synchronize on his wall in sixteen sixty five.",
+   "img": "an old pocket watch hanging beside a heavy swinging pendulum weight",
+   "cap": "sixteen sixty five"
+  },
+  {
+   "line": "He noticed them locking into phase because of invisible impulses traveling through the wood.",
+   "img": "two clocks hanging from a single wooden beam showing identical times",
+   "cap": "same phase"
+  },
+  {
+   "line": "If you change the coupling setup, they can even lock into an opposite phase.",
+   "img": "two pendulums swinging in completely opposite directions at the exact same time",
+   "cap": "opposite phase"
+  },
+  {
+   "line": "One swings left while the neighbor swings right without ever breaking the rule.",
+   "img": "mirrored arrows pointing left and right from two central devices",
+   "cap": "mirrored swing"
+  },
+  {
+   "line": "Even human applause in a large concert hall follows this exact same synchronization trick.",
+   "img": "many hands clapping together in a crowded auditorium seating area",
+   "cap": "clapping hands"
+  },
+  {
+   "line": "Fireflies flash in glowing unison along riverbanks by adjusting their internal biological timers.",
+   "img": "glowing bugs blinking together on a dark tree branch at night",
+   "cap": "flashing bugs"
+  },
+  {
+   "line": "Coupled oscillators always find harmony when they share a medium to exchange their motion.",
+   "img": "musical tuning forks sending sound waves into a shared wooden box",
+   "cap": "shared medium"
+  },
+  {
+   "line": "Energy transfer can coordinate ticking clocks, but what happens when a moving object slams into your body?",
+   "img": "the hero looking surprised as a large boxing glove flies toward him",
+   "cap": "slams into you"
+  },
+  {
+   "line": "Why does catching a fast moving ball hurt your hands so much more than you expect?",
+   "img": "the hero holding his stinging hands in pain",
+   "cap": "ouch"
+  },
+  {
+   "line": "A tennis ball fired from a cannon can knock a person completely over.",
+   "img": "a simple cannon shooting a tennis ball",
+   "cap": "cannon"
+  },
+  {
+   "line": "Every moving object carries a hidden quantity called momentum inside its motion.",
+   "img": "a glowing ball flying through the air",
+   "cap": "momentum"
+  },
+  {
+   "line": "Physicists calculate momentum by multiplying the mass of the object by its velocity.",
+   "img": "a balance scale weighing a heavy object",
+   "cap": "mass times velocity"
+  },
+  {
+   "line": "A fast light ball can easily carry more momentum than a slow heavy one.",
+   "img": "a tiny fast bullet beating a slow boulder",
+   "cap": "fast vs slow"
+  },
+  {
+   "line": "When you catch that ball, it must drop from high speed to zero instantly.",
+   "img": "the hero stopping a fast ball suddenly",
+   "cap": "zero speed"
+  },
+  {
+   "line": "Force equals the change in momentum divided by the stopping time.",
+   "img": "a math fraction with momentum on top",
+   "cap": "force formula"
+  },
+  {
+   "line": "If the stopping time is very short, the resulting impact force spikes massively.",
+   "img": "a graph shooting straight up into a peak",
+   "cap": "high force"
+  },
+  {
+   "line": "This explains why a sudden wall collision feels like getting hit by a truck.",
+   "img": "a car crashing into a solid brick wall",
+   "cap": "crash"
+  },
+  {
+   "line": "Your hands absorb all that kinetic energy in a fraction of a single second.",
+   "img": "a stopwatch ticking down very fast",
+   "cap": "one second"
+  },
+  {
+   "line": "Now imagine pulling your hands backward while catching the flying tennis ball.",
+   "img": "the hero pulling his arms back in slow motion",
+   "cap": "pull back"
+  },
+  {
+   "line": "This clever action extends the stopping time over a much longer physical distance.",
+   "img": "a long stretched out arrow pointing right",
+   "cap": "longer time"
+  },
+  {
+   "line": "Spreading out the impact duration lowers the peak force hitting your skin.",
+   "img": "a flat gentle slope on a math graph",
+   "cap": "lower force"
+  },
+  {
+   "line": "Catching extends the stop time and safely lowers the painful impact force.",
+   "img": "the hero smiling while safely holding the ball",
+   "cap": "safe catch"
+  },
+  {
+   "line": "Baseball outfielders always slide their gloved hands backward to cushion hard hits.",
+   "img": "a baseball player wearing a large padded mitt",
+   "cap": "baseball glove"
+  },
+  {
+   "line": "Stiff rigid arms create tiny stop times and maximum painful hand damage.",
+   "img": "rigid stiff arms bending backward painfully",
+   "cap": "stiff arms"
+  },
+  {
+   "line": "The physics cannon tests your resilient body rather than just the flying ball.",
+   "img": "the hero standing bravely in front of the cannon",
+   "cap": "the test"
+  },
+  {
+   "line": "Invisible forces constantly govern how everyday objects interact during high speed impacts.",
+   "img": "invisible glowing energy waves around a flying object",
+   "cap": "invisible forces"
+  },
+  {
+   "line": "Every single collision obeys these strict mathematical rules of motion and time.",
+   "img": "spinning gears interlocking inside a clock",
+   "cap": "rules"
+  },
+  {
+   "line": "Understanding stop times and forces reveals how momentum rules every single collision.",
+   "img": "the hero pointing at a large glowing momentum sign",
+   "cap": "understanding"
+  },
+  {
+   "line": "Physics relies on hidden energy shifts, momentum rules, and secret forces to shape our reality.",
+   "img": "the hero pointing at a floating apple",
+   "cap": "hidden forces"
+  },
+  {
+   "line": "Every illusion breaks down once you look at the math beneath the surface.",
+   "img": "the hero looking at numbers through a magnifying glass",
+   "cap": "look at math"
+  },
+  {
+   "line": "Watch our next video to uncover more hidden physics laws.",
+   "img": "the hero waving next to a giant arrow",
+   "cap": "watch next"
+  }
+ ],
+ "gap": 0.15
+}
